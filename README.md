@@ -1,5 +1,10 @@
 # bg_interdetto
 
+
+<img width="1672" height="941" alt="bginterdetto" src="https://github.com/user-attachments/assets/e60e4ee3-4796-4512-9ee2-5e00e6da48ab" />
+
+https://www.youtube.com/watch?v=QlSoPLGMmVM
+
 Versione aggiornata con compatibilità ESX, QBCore e Qbox.
 
 ## Configurazione rapida
